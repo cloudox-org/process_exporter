@@ -4,8 +4,8 @@
 
 Name: process_exporter
 Version: 0.8.7
-Release: 1%{?dist}
-Summary: Process exporter for Prometheus.
+Release: 2%{?dist}
+Summary: Prometheus exporter for process metrics
 License: MIT
 URL:     https://github.com/ncabatoff/process-exporter
 
@@ -58,5 +58,8 @@ exit 0
 %config(noreplace) %{_sysconfdir}/prometheus/%{name}.yml
 
 %changelog
-* Thu Apr 23 2026 Ivan Garcia <igarcia@cloudox.org> - 0.8.7
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.8.7-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Thu Apr 23 2026 Ivan Garcia <igarcia@cloudox.org> - 0.8.7-1
 - Initial packaging for the 0.8.7 branch
